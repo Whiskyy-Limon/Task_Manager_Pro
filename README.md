@@ -29,7 +29,7 @@ Task-Manager-Pro/
 ## Instalacion paso a paso
 1. Clonar repositorio
 ```
-git clone https://github.com/tu-usuario/task-manager-pro.git
+git clone https://github.com/Whiskyy-Limon/Task_Manager_Pro.git
 cd Task-Manager-Pro
 ```
 
@@ -59,7 +59,7 @@ npm run dev
 ## Variables de entorno
 ### Backend (`backend/.env`)
 ```
-PORT=4000
+PORT=5000
 DATABASE_URL="mysql://usuario:password@localhost:3306/task_manager_pro"
 JWT_SECRET=tu_secreto_seguro
 JWT_EXPIRES_IN=7d
